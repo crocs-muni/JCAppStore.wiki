@@ -31,7 +31,7 @@ you to keep it in order to speed up installations.
 
 ***
 
-### FAQ: The verification fails
+### FAQ: The signature verification fails
    
    **The verification is not performed**: you need to have GnuPG installed and the store needs to be able to launch it (rights restrictions).
    
