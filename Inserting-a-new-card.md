@@ -16,10 +16,23 @@ The card authentication is executed as follows:
    
    ![Authentication activity diagram](https://github.com/crocs-muni/JCAppStore/blob/master/readme-res/auth-activity-diagram.png)
 
+
+
 ### Keys
 We support only the one-valued key versions. Each card needs three different keys in order to authenticate to it as an administrator (to modify or display its contents): ENC, MAC, DEK. These three keys can be derived from the one "Master key" using a <I>diversification method</i>.
 
-In <b>cards.ini</b> file in <u>[your documents folder]/JcAppStore/data</u> you can specify only the master key value, the diversification method (default: none) and whether the store should authenticate to the desired card (auth = true/false). This file contains every card that has been inserted since the installation - in case there are multiple cards present, search the card by ID. The ID value is displayed every time some warning pops up (or when the card is successfully authenticated to, in the middle of the main menu bar).
+Important file is <b>cards.ini</b> file in <u>[your documents folder]/JcAppStore/data</u>. This file contains every card that has been inserted since the installation - in case there are multiple cards present, search the card by ID. The ID value is displayed every time some warning pops up (or when the card is successfully authenticated to, in the middle of the main menu bar).
+
+#### Custom master key ####
+
+We do not recommend to change default master key if you don't have a reason to do so 
+(e.g. you know you have to). However, if you've already changed it (or the application doesn't know the default test key for your card), 
+then you need to modify the **cards.ini** file.
+
+1) Locate the file in \[your default documents folder\]/JCAppStore/data/
+2) Search for your card block, beginning with \[card id value here\]. The card id can be obtained from the store (just plug in the card, the error message will show you the card id).
+3) Modify the key field - set the correct master key value (in hex string, we don't support the 3-piece keys yet).
+4) Modify the auth field - set value to true if not set, for the store to actually try to authenticate to the card.
 
 ### Unknown test key
 In case the JCAppStore fails to authenticate to your card even though you did not change the test key, let us know. We will add the card to our list as it is unknown card type.
