@@ -4,7 +4,12 @@ By default, only Applet instances are displayed. You can switch between the disp
 * SD/ISD - Security Domain: also an applet, it is the manager that allows us to install other applets and so on.
 
 ### Installation
-You can install an applet from your computer (see INSTALL APPLET icon on "My Card" panel). Or, you can install any application from the store. For more info, see TODO.
+You can install an applet from your computer (see "INSTALL APPLET from this PC" icon on "My Card" panel). Or, you can install any application from the store. 
+
+#### Custom applets
+In case you're installing applet from your PC, not much features are included as we don't know about the applet much. The applet will be installed as-is, and the only checks performed are space requirements and the applet signature if provided: the installation dialog window asks for <i>detached signature file</i>. It is only GUI replacement of traditional GnuPG signature verification - the public key must be in your keyring.
+#### Store applets
+For information on store installations see [Install applet from the Store](https://github.com/crocs-muni/JCAppStore/wiki/Install-applet-from-the-Store).
 
 ### Deletion
 When you select an instance on "My Card" panel, you can uninstall it in the details window unless it is a security domain. The installation will fail in case you are deleting a package and its applet instance is present. When deleting an applet, the application may ask for permission if the applet stores information. In <i>Simple use</i> mode, applet deletion will delete the package too in case the removed applet is its only active instance.
