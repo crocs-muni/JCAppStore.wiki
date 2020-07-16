@@ -9,3 +9,4 @@
 * [Content Management](https://github.com/crocs-muni/JCAppStore/wiki/Content-Management)
 * [Install applet from the Store](https://github.com/crocs-muni/JCAppStore/wiki/Install-applet-from-the-Store)
 * [Use Modes](https://github.com/crocs-muni/JCAppStore/wiki/Use-Modes)
+* [Compatibility issues](https://github.com/crocs-muni/JCAppStore/wiki/JCAlgTest-Integration)
