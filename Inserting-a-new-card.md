@@ -20,3 +20,6 @@ The card authentication is executed as follows:
 We support only the one-valued key versions. Each card needs three different keys in order to authenticate to it as an administrator (to modify or display its contents): ENC, MAC, DEK. These three keys can be derived from the one "Master key" using a <I>diversification method</i>.
 
 In <b>cards.ini</b> file in <u>[your documents folder]/JcAppStore/data</u> you can specify only the master key value, the diversification method (default: none) and whether the store should authenticate to the desired card (auth = true/false). This file contains every card that has been inserted since the installation - in case there are multiple cards present, search the card by ID. The ID value is displayed every time some warning pops up (or when the card is successfully authenticated to, in the middle of the main menu bar).
+
+### Unknown test key
+In case the JCAppStore fails to authenticate to your card even though you did not change the test key, let us know. We will add the card to our list as it is unknown card type.
