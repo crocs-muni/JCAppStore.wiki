@@ -44,5 +44,5 @@ When found any unsupported ones, we display a warning that the installation proc
 This process can be problematic due to several reasons; it is worth to try to install the applet anyway. This only helps you to understand the source of the problem in case the installation fails.
 
 The detection might not be accurate because:
-* The unsupported keywords used in the applet might not be present in the compiled version - it can be removed for example because it was defined, but not used.
+* The unsupported keywords used in the applet might not be present in the compiled version - it can be removed by compiler for example, because it was defined, but not used afterward.
 * The applet might use other libraries the JcAlgTest does not check compatibility with: in that case, the installation might fail even though we do not find any issues.
