@@ -36,16 +36,15 @@ You can browse the store using search bar in the left menu. You can search eithe
 
 Where to next?
 -----
-**[Home](https://github.com/crocs-muni/JCAppStore/wiki)**
 
-**[Install the store](https://github.com/crocs-muni/JCAppStore/wiki/Installation)**
+**[Install the store](https://github.com/crocs-muni/JCAppStore/wiki/Installation)** - guide on how to proceed with the installation on various operating systems
 
-**[Basic terms and knowledge](https://github.com/crocs-muni/JCAppStore/wiki/Basic-terms-and-knowledge-required)**
+**[Basic terms and knowledge](https://github.com/crocs-muni/JCAppStore/wiki/Basic-terms-and-knowledge-required)** - basic terms you should know
 
-**[Card Management](https://github.com/crocs-muni/JCAppStore/wiki/Card-Management)**
-* [Card insertion](https://github.com/crocs-muni/JCAppStore/wiki/Inserting-a-new-card)
-* [Content Management](https://github.com/crocs-muni/JCAppStore/wiki/Content-Management)
-* [Install applet from the Store](https://github.com/crocs-muni/JCAppStore/wiki/Install-applet-from-the-Store)
-* [Use Modes](https://github.com/crocs-muni/JCAppStore/wiki/Use-Modes)
+**[Card Management](https://github.com/crocs-muni/JCAppStore/wiki/Card-Management)** - overall card management "signpost"
+* [Card insertion](https://github.com/crocs-muni/JCAppStore/wiki/Inserting-a-new-card) - description of card recognition and authentication process
+* [Content Management](https://github.com/crocs-muni/JCAppStore/wiki/Content-Management) - description of card management
+* [Install applet from the Store](https://github.com/crocs-muni/JCAppStore/wiki/Install-applet-from-the-Store) - how works the Store software installation
+* [Use Modes](https://github.com/crocs-muni/JCAppStore/wiki/Use-Modes) - what are Use Modes
 
   
