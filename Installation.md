@@ -1,12 +1,14 @@
-   
-#### Windows
+  **The store runs on java, make sure you have Java Runtime Environment (JRE) first.** Any version 8+ 
+(also called 1.8+) should be convenient.
+ 
+### Windows
 In Releases, download the latest windows zip file. Extract contents of the zip and open it. Inside, double click 
 JCAppStore-[version]-win.jar file - it is an installer that will install the store for you: follow the instructions.
 
 You should be able to run the installer by double-clicking; if it asks for the software to run the .jar with, select JRE
 from `C:\Program Files\Java\jre_[version]\bin\java.exe`.
 
-#### Unix/Linux
+### Unix/Linux
 For ubuntu/debian, a `.deb` package is available. Just install the package and run the application twice: for the first time using `root`:
 ```
 $ sudo jcapp
@@ -14,7 +16,7 @@ $ sudo jcapp
 The store has to change access rights for the JCAppStore sources folder. We are unable to do it when installing as we can't 
 get the user name we should change the rights to. All necessary setup is done and the shell exits. Now run jcappstore again: `jcapp`
 
-###### Universal UNIX
+##### Universal UNIX
 1. Download the tar ball for unix from the latest release and extract it.
 2. Decide on where to put the application data. We recommed to choose folder such as: **/usr/share/java**
 3. Inside your selected folder, create another folder called **JCAppStore** and move here all files from the package except launcher.sh file.
@@ -24,7 +26,7 @@ visible from anywhere and rename it conveniently (**jcapp**, for example). You m
 **chmod u+x launcher.sh**. It is up to you where the script is located and how the application will be launched. 
 All you need to do is execute the shell script.
 
-###### Apple OS-x
+##### Apple OS-x
 Apple is also a UNIX system. Use the guide above.
 
 Advanced:
