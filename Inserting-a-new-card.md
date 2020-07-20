@@ -1,3 +1,14 @@
+### Disabled Smart Card Resource Manager
+A smart card daemon (service) must be running on the host computer in order to communicate with smart cards.
+#### Windows
+The service is a part of the operating system. In case it is not running, enable the service. Search "Services" in your programs and enable all services that contain "Smart Card" in their name. Up to Windows 8, only one service exists. From Windows 10, there are two services that must be enabled: **Smart Card service** and **Certificate Propagation service**.
+
+    Note: plug-in the smart card before service enablement. The OS will consider the services wasteful otherwise: they will be most likely shut down again.
+
+#### UNIX-like OS: Linux, Mac and other OS
+Install the PC/SC driver and make sure the driver is running. You can download any driver, a good working one is [OpenSC](https://github.com/OpenSC/OpenSC/wiki/Quick-Start-with-OpenSC). It is also available through various distributions and packaging systems for Linux.
+
+### New Card Insertion
 Upon a card insertion, the card is detected automatically. In case, another card reader is inserted, the application will
 * switch to a new card in case the other reader is empty
 * not take any action in case another card is being displayed
@@ -12,7 +23,7 @@ The card authentication is executed as follows:
     1) If the test key is found the card is authenticated **immediately** with it as **we suppose user did not change the test key**.
     2) If no test key found the user is asked whether to use the common test key 4041..4E4F.
 
-##### Activity diagram: authentication
+##### Activity Diagram: Authentication
    
    ![Authentication activity diagram](https://github.com/crocs-muni/JCAppStore/blob/master/readme-res/auth-activity-diagram.png)
 
@@ -34,5 +45,5 @@ then you need to modify the **cards.ini** file.
 3) Modify the key field - set the correct master key value (in hex string, we don't support the 3-piece keys yet).
 4) Modify the auth field - set value to true if not set, for the store to actually try to authenticate to the card.
 
-### Unknown test key
+### Unknown Test Key
 In case the JCAppStore fails to authenticate to your card even though you did not change the test key, let us know. We will add the card to our list as it is unknown card type.
