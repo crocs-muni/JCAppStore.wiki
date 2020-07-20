@@ -3,7 +3,7 @@ A smart card daemon (service) must be running on the host computer in order to c
 #### Windows
 The service is a part of the operating system. In case it is not running, enable the service. Search "Services" in your programs and enable all services that contain "Smart Card" in their name. Up to Windows 8, only one service exists. From Windows 10, there are two services that must be enabled: **Smart Card service** and **Certificate Propagation service**.
 
-    Note: plug-in the smart card before service enablement. The OS will consider the services wasteful otherwise: they will be most likely shut down again.
+> Note: plug-in the smart card before service enablement. The OS will consider the services wasteful otherwise: they will be most likely shut down again.
 
 #### UNIX-like OS: Linux, Mac and other OS
 Install the PC/SC driver and make sure the driver is running. You can download any driver, a good working one is [OpenSC](https://github.com/OpenSC/OpenSC/wiki/Quick-Start-with-OpenSC). It is also available through various distributions and packaging systems for Linux.
