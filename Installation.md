@@ -16,6 +16,11 @@ $ sudo jcapp
 The store has to change access rights for the JCAppStore sources folder. We are unable to do it when installing as we can't 
 get the user name we should change the rights to. All necessary setup is done and the shell exits. Now run jcappstore again: `jcapp`
 
+> 
+> We use a command line from time to time. You need to have `bash` installed so that the store can run `PGP`, `JCAlgTest` and other software. We
+> are going to work on this a little to make JCAppStore more portable in the future.
+>
+
 ##### Universal UNIX
 1. Download the tar ball for unix from the latest release and extract it.
 2. Decide on where to put the application data. We recommed to choose folder such as: **/usr/share/java**
