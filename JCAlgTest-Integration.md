@@ -1,5 +1,5 @@
 ```
-Note: this is written beforehand: the functionality is being delivered in weeks.
+Note: this is already implemented in the **master** branch, but a release has not been issued yet.
 ```
 
 The store integrates JcALgTest tool:
