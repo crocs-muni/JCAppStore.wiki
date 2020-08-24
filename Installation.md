@@ -8,6 +8,10 @@ JCAppStore-[version]-win.jar file - it is an installer that will install the sto
 You should be able to run the installer by double-clicking; if it asks for the software to run the .jar with, select JRE
 from `C:\Program Files\Java\jre_[version]\bin\java.exe`.
 
+>
+>  Note: if you are unable to run the .jar file, use command line: `java -jar FileToRun.jar` instead. We are working on delivering the .exe versions, these are going to be introduced in the next release v1.2 in September 2020.
+>
+
 ### Unix/Linux
 For ubuntu/debian, a `.deb` package is available. Just install the package and run the application twice: for the first time using `root`:
 ```
