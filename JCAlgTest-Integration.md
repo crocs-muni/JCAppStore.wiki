@@ -1,7 +1,3 @@
-```
-Note: this is already implemented in the **master** branch, but a release has not been issued yet.
-```
-
 The store integrates JcALgTest tool:
 * The tool is very useful and providing a GUI interface might prove very effective in gathering more content
 * We use the tool to recognize the dependencies of your card: we analyze the applet source code and compare it with the support information given by JcAlgTest - this way, we can recognize incompatible applets and cards.
