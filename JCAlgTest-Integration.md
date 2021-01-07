@@ -42,3 +42,4 @@ This process can be problematic due to several reasons; it is worth to try to in
 The detection might not be accurate because:
 * The unsupported keywords used in the applet might not be present in the compiled version - it can be removed by compiler for example, because it was defined, but not used afterward.
 * The applet might use other libraries the JcAlgTest does not check compatibility with: in that case, the installation might fail even though we do not find any issues.
+* Not every keyword (from the source files) is required to install the application (say ALG_DES_ECB_PKCS5) but once you install such applet on a card that does not support certain keyword, the card (meaning the applet on your card) will refuse to perform an opration that requires this algorithm use (e.g. encrypt a message with DES in ECB mode).
