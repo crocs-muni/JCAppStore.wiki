@@ -34,3 +34,34 @@ Advanced:
 We are going to introduce Apple-specific .tar distribution (some GUI features), but now we are unable to build it because
 we have no access to a mac computer. You can build yours version: in the `AppletStore` class, uncomment the applet-specific
 lines and build the application.
+
+
+## In the future:
+### Windows
+Simply download and run the Windows installer. If Windows try to prevent you from running the installer, it is because we are no verified distributor. Just search for 'more' or 'advanced' options and run it anyway.
+
+Note: you need two things installed first:
+- Java JDK 11.0.2+. The installer will try to install java manually if missing (or not in your PATH). You can download java manually also from [here](https://bell-sw.com/pages/downloads/#/java-16-current).
+- Optional (recommended): [GnuPG](https://gnupg.org/). This is not a standard part of windows. It is not necessary for JCAppStore to work, but it will make things more secure for you.
+
+
+### Linux
+Simply download and run the Linux installer (`.run` file). You will probably have to allow execution of that file: you can either
+- right click and select `Properties`, there under permissions allow execution, or 
+- run `chmod 755 [installer file name]` in terminal
+
+Note: you need two things installed first:
+- Java JDK 11.0.2+. Linux installer is an exception, java will not be automatically installed if missing. You can install java easily using terminal, for example: `sudo apt install openjdk-11-jdk` (do not install `jre` versions, but `jdk` ones).
+- A smart card driver `opensc`. This is not required by the installation process, but the smart card detection cannot work (and the application will tell you itself). For example `sudo apt-get install -y opensc`.
+
+In case a desktop shortcut was not created and instead, you see a text file `JCAppStore.desktop`, simply allow execution as described above and if it does not work, then perform right-click and select `Allow Launching`.
+
+### MacOS
+
+
+### FAQ
+**No smart card service enabled**
+- Windows: try to insert your card first. The service is not running because it is not required. If it does not work, there are plenty of tutorials on how to [enable smart card services](https://www.youtube.com/watch?v=dBt5bIV7Ziw&ab_channel=Win10User).
+- Other platforms: Install a smart card driver such as `opensc`.
+
+
