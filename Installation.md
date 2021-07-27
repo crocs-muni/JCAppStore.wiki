@@ -51,4 +51,10 @@ All you need to do is execute the shell script.
 - Windows: try to insert your card first. The service is not running because it is not required. If it does not work, there are plenty of tutorials on how to [enable smart card services](https://www.youtube.com/watch?v=dBt5bIV7Ziw&ab_channel=Win10User).
 - Other platforms: Install a smart card driver such as `opensc`.
 
+**On Linux, the application fails to run: Can't connect to X11 window**
+- please exit superuser mode. This happens if you switched to superuser using `su` command.
+
+**When selecting an applet from the store, the application freezes and nothing happens**
+- you are missing JavaFX dependency. Please, install OpenJFX.
+
 
