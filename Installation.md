@@ -3,7 +3,7 @@
 Simply download and run the Windows installer. If Windows try to prevent you from running the installer, it is because we are no verified distributor. Just search for 'more' or 'advanced' options and run it anyway.
 
 Note: you need two things installed first:
-- Java JDK 11.0.2+. The installer will try to install java manually if missing (or not in your PATH). You can download java manually also from [here](https://bell-sw.com/pages/downloads/#/java-16-current). **The installer will fail to install JAVA as of now, please, do this manually.**
+- Java JDK 11.0.2+. The installer will try to install java manually if missing (or not in your PATH) automatically. You can also download java manually from [here](https://adoptopenjdk.net/index.html?variant=openjdk16&jvmVariant=hotspot).
 - Optional (recommended): [GnuPG](https://gnupg.org/). This is not a standard part of windows. It is not necessary for JCAppStore to work, but it will make things more secure for you.
 
 
@@ -13,7 +13,7 @@ Simply download and run the Linux installer (`.run` file). You will probably hav
 - run `chmod 755 [installer file name]` in terminal
 
 Note: you need three things installed first:
-- Java JDK 11.0.2+. Linux installer is an exception, java will not be automatically installed if missing. You can install java easily using terminal, for example: `apt install openjdk-11-jdk` (do not install `jre` versions, but `jdk` ones).
+- Java JDK 11.0.2+. Linux installer is an exception, java will not be automatically installed if missing. You can install java easily using terminal, for example: `apt install openjdk-16-jdk` (do not install `jre` versions, but `jdk` ones). The command might vary depending on your setup.
 - A smart card driver `opensc`. This is not required by the installation process, but the smart card detection cannot work (and the application will tell you itself). For example `apt-get install -y opensc`.
 - JavaFX. You can try to run JCAppStore without installing it. However, if you open some applet details in the store and nothing happens, it means the renderer failed to initialize. You can install JavaFX for example as `apt-get install openjfx`
 
