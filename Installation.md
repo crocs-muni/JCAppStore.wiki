@@ -39,7 +39,7 @@ Download the tarball from the latest release and extract it. You might
 
 
 2. Decide on where to put the application data. We recommend to choose folder such as: **/usr/share/java**
-3. Inside your selected folder, create another folder called **JCAppStore** and move here all files from the package except launcher.sh file.
+3. Inside your selected folder, create another folder called **JCAppStore** and move here `src/` folder and  `JCAppStore.jar` file.
 4. Modify **launcher.sh** file: set `DIR=path_to_the_sources`. For example: `DIR=/usr/share/java/JCAppStore`
 5. Put the launcher script anywhere you like and launch the app with it. You can put it inside `/usr/bin` folder so that it is visible from anywhere and rename it conveniently (**jcapp**, for example). You may have to set executable rights to the launcher as follows: 
 **chmod u+x launcher.sh**. It is up to you where the script is located and how the application will be launched. 
