@@ -13,7 +13,7 @@ Simply download and run the Linux installer (`.run` file). You will probably hav
 - run `chmod 755 [installer file name]` in terminal
 
 Note: you need three things installed first:
-- Java JDK 11.0.2+. Linux installer is an exception, java will not be automatically installed if missing. You can install java easily using terminal, for example: `apt install openjdk-16-jdk` (do not install `jre` versions, but `jdk` ones). The command might vary depending on your setup.
+- Java JDK 11.0.2+. Linux installer is an exception, java will not be automatically installed if missing. You can install java easily using terminal, for example: `apt-get install openjdk-16-jdk` (do not install `jre` versions, but `jdk` ones). The command might vary depending on your setup.
 - A smart card driver `opensc`. This is not required by the installation process, but the smart card detection cannot work (and the application will tell you itself). For example `apt-get install -y opensc`.
 - JavaFX. You can try to run JCAppStore without installing it. However, if you open some applet details in the store and nothing happens, it means the renderer failed to initialize. You can install JavaFX for example as `apt-get install openjfx`
 
