@@ -12,9 +12,10 @@ Simply download and run the Linux installer (`.run` file). You will probably hav
 - right click and select `Properties`, there under permissions allow execution, or 
 - run `chmod 755 [installer file name]` in terminal
 
-Note: you need two things installed first:
-- Java JDK 11.0.2+. Linux installer is an exception, java will not be automatically installed if missing. You can install java easily using terminal, for example: `sudo apt install openjdk-11-jdk` (do not install `jre` versions, but `jdk` ones).
-- A smart card driver `opensc`. This is not required by the installation process, but the smart card detection cannot work (and the application will tell you itself). For example `sudo apt-get install -y opensc`.
+Note: you need threethings installed first:
+- Java JDK 11.0.2+. Linux installer is an exception, java will not be automatically installed if missing. You can install java easily using terminal, for example: `apt install openjdk-11-jdk` (do not install `jre` versions, but `jdk` ones).
+- A smart card driver `opensc`. This is not required by the installation process, but the smart card detection cannot work (and the application will tell you itself). For example `apt-get install -y opensc`.
+- JavaFX. You can try to run JCAppStore without installing it. However, if you open some applet details in the store and nothing happens, it means the renderer failed to initialize. You can install JavaFX for example as `àpt-get install openjfx`
 
 In case a desktop shortcut was not created and instead, you see a text file `JCAppStore.desktop`, simply allow execution as described above and if it does not work, then perform right-click and select `Allow Launching`.
 
