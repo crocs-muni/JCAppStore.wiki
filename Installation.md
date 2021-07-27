@@ -57,4 +57,5 @@ All you need to do is execute the shell script.
 **When selecting an applet from the store, the application freezes and nothing happens**
 - you are missing JavaFX dependency. Please, install OpenJFX.
 
-
+**Missing desktop shortcut - how do I run JCAppStore?**
+In the folder you've installed JCAppStore is an executable file (windows) or script (other). Running it will launch the application. You can create your desired shortcut using standard ways (e.g. `.desktop` file in Linux that runs the script).
