@@ -28,7 +28,16 @@ Note: you need two things installed first:
 - A smart card driver `opensc`. This is not required by the installation process, but the smart card detection cannot work (and the application will tell you itself).
 
 ### Universal UNIX
-1. Download the tarball from the latest release and extract it.
+
+1. Get the binaries
+
+**We recommend to build the application by yourself. Due to JavaFX native library dependencies, it is very likely the store GUI will fail to display applet details.** Just download this repository and run `gradle prepareInstallBuilderForUNIX`. Ready-to-run `jar` file will be in `./build/deploy-unix/`
+
+OR 
+
+Download the tarball from the latest release and extract it. You might
+
+
 2. Decide on where to put the application data. We recommend to choose folder such as: **/usr/share/java**
 3. Inside your selected folder, create another folder called **JCAppStore** and move here all files from the package except launcher.sh file.
 4. Modify **launcher.sh** file: set `DIR=path_to_the_sources`. For example: `DIR=/usr/share/java/JCAppStore`
