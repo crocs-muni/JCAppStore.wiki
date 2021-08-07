@@ -1,6 +1,6 @@
 **[Home](https://github.com/crocs-muni/JCAppStore/wiki)**
 
-**[Install the store](https://github.com/crocs-muni/JCAppStore/wiki/Installation)**
+**[Install the store](https://github.com/crocs-muni/JCAppStore/wiki/Installation-&-First-Run)**
 
 **[Basic terms and knowledge](https://github.com/crocs-muni/JCAppStore/wiki/Basic-terms-and-knowledge-required)**
 
