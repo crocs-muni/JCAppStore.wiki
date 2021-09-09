@@ -1,6 +1,6 @@
 The store integrates JcALgTest tool:
 * We hope to gather more content (smart card test results) to grow our database, JCAppStore allows for one click simple smart card testing
-* We use the tool to recognize the dependencies of your card: we analyze the applet source code and compare it with the support information given by JcAlgTest - this way, we can recognize incompatible applets and cards.
+* We use the tool to recognize the smart card compatibility: we analyze the applet source code and compare it with the support information given by JcAlgTest - this way, we can recognize incompatible applets and cards.
 
 When a card is inserted, the JcAlgTest database is searched for your card. If the type is unknown, we are unable to check the incompatibilities on the applets we provide in the store.
 
